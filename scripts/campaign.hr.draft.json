@@ -1,0 +1,12 @@
+{
+  "name": "HR Internal Announcement (DRAFT — do not POST until approved)",
+  "sender": "+1XXXXXXXXXX",
+  "listName": "HR-All-Staff-Dec2026",
+  "body": "Company update: [topic]. Reply STOP to opt out. Questions? Contact HR at hr@company.com.",
+  "mediaUrls": [],
+  "notes": {
+    "compliance": "Include opt-out language for promotional content; internal operational messages may differ—confirm with legal/HR policy.",
+    "segments": "Keep under 160 chars per segment where possible; longer bodies use multiple SMS segments.",
+    "timestamp": "Optional ISO-8601 schedule, e.g. 2026-12-15T14:00:00.000Z — omit to send immediately when you POST /public/campaigns"
+  }
+}
