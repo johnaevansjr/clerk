@@ -1,6 +1,5 @@
 {
-  "snapshot": "snapshot-20261208-19c329de-cbe9-45d7-977a-2b51826a4838",
   "baseInstall": "command -v jq >/dev/null || (apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq jq)",
-  "install": "[ ! -d '/agent/repos/clerk' ] || cd '/agent/repos/clerk' || exit $?\nchmod +x scripts/clerk-chat.sh\ntest -f scripts/clerk-chat.sh",
+  "install": "[ ! -d '/agent/repos/clerk' ] || cd '/agent/repos/clerk' || exit $?\nchmod +x scripts/clerk-chat.sh\ntest -f scripts/clerk-chat.sh\n./scripts/clerk-chat.sh draft-campaign >/dev/null",
   "start": ""
 }
