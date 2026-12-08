@@ -17,8 +17,12 @@ The public API can **batch-create contacts** but does **not** document adding th
 1. In Clerk Chat UI, create a static list, e.g. `HR-All-Staff-Dec2026`.
 2. Run `import-csv` to create/update contacts (tags each row with `data.hrListTag`).
 3. Add those contacts to the list via **Contacts → Import CSV** with **“Add contacts to a list”**, or bulk-add from the list UI.
-4. Edit `campaign.hr.draft.json` (`sender`, `listName`, `body`).
-5. Run `draft-campaign` to review; run `send-campaign` only after HR/legal approval.
+4. Edit a draft JSON (`sender`, `listName`, `body`). Scenario drafts:
+   - `campaign.hr.draft.json` — SMS channel test
+   - `campaign.hr.open-enrollment.draft.json`
+   - `campaign.hr.office-closure.draft.json`
+   - `campaign.hr.safety-update.draft.json`
+5. Run `draft-campaign [file]` to review; run `send-campaign` only after HR/legal approval.
 
 ## Commands
 

@@ -1,0 +1,12 @@
+{
+  "name": "E470 HR — open enrollment reminder (DRAFT)",
+  "sender": "+1XXXXXXXXXX",
+  "listName": "HR-All-Staff-Dec2026",
+  "body": "E470 HR: Open enrollment ends Dec 15. Enroll at benefits.e470.com or see HR. Need help? hr@e470.com Reply STOP to opt out.",
+  "mediaUrls": [],
+  "notes": {
+    "scenario": "Open enrollment deadline reminder",
+    "placeholders": "Replace Dec 15, benefits.e470.com, and sender before send.",
+    "timestamp": "Optional ISO-8601 schedule, e.g. 2026-12-10T09:00:00.000Z"
+  }
+}

@@ -1,12 +1,17 @@
 {
-  "name": "HR Internal Announcement (DRAFT — do not POST until approved)",
+  "name": "E470 HR — employee SMS demo (DRAFT)",
   "sender": "+1XXXXXXXXXX",
   "listName": "HR-All-Staff-Dec2026",
-  "body": "Company update: [topic]. Reply STOP to opt out. Questions? Contact HR at hr@company.com.",
+  "body": "E470 HR: We are turning on employee text alerts. This is a test - no action needed. Questions? hr@e470.com Reply STOP to opt out.",
   "mediaUrls": [],
   "notes": {
-    "compliance": "Include opt-out language for promotional content; internal operational messages may differ—confirm with legal/HR policy.",
-    "segments": "Keep under 160 chars per segment where possible; longer bodies use multiple SMS segments.",
-    "timestamp": "Optional ISO-8601 schedule, e.g. 2026-12-15T14:00:00.000Z — omit to send immediately when you POST /public/campaigns"
+    "compliance": "Confirm with HR/legal whether STOP language is required for internal operational texts in your jurisdiction and TCR use case.",
+    "segments": "Recommended body is ~1 SMS segment (under 160 chars). Longer alternates below may bill as 2 segments.",
+    "timestamp": "Optional ISO-8601 schedule, e.g. 2026-12-15T14:00:00.000Z — omit to send immediately when you POST /public/campaigns",
+    "alternateBodies": [
+      "E470 HR: Reminder—complete your open enrollment by [DATE] at [LINK]. Need help? hr@e470.com Reply STOP to opt out.",
+      "E470 HR: The office closes at noon Fri [DATE] for [reason]. Remote staff: normal hours unless your manager says otherwise. hr@e470.com Reply STOP to opt out.",
+      "E470 HR: Important safety update for all staff. Read the full notice in your email (subject: [SUBJECT]). Questions: hr@e470.com Reply STOP to opt out."
+    ]
   }
 }
