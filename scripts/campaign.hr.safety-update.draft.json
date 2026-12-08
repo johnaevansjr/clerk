@@ -1,0 +1,12 @@
+{
+  "name": "E470 HR — safety update pointer (DRAFT)",
+  "sender": "+1XXXXXXXXXX",
+  "listName": "HR-All-Staff-Dec2026",
+  "body": "E470 HR: Safety update for all staff. Check email today: subject E470 Safety Notice. Questions? hr@e470.com Reply STOP to opt out.",
+  "mediaUrls": [],
+  "notes": {
+    "scenario": "Urgent or important update; full detail in email",
+    "placeholders": "Replace email subject line and sender before send. Do not put sensitive incident detail in SMS.",
+    "timestamp": null
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "E470 HR — office early close (DRAFT)",
+  "sender": "+1XXXXXXXXXX",
+  "listName": "HR-All-Staff-Dec2026",
+  "body": "E470 HR: Office closes at noon Fri Dec 26 for the holiday. Remote staff: follow your usual schedule unless your manager contacts you. hr@e470.com Reply STOP to opt out.",
+  "mediaUrls": [],
+  "notes": {
+    "scenario": "Early close / holiday hours",
+    "placeholders": "Replace date, reason, and remote guidance before send.",
+    "timestamp": "Optional ISO-8601 schedule, e.g. 2026-12-24T08:00:00.000Z"
+  }
+}
